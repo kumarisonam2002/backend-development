@@ -6,6 +6,10 @@ const app=express()
 dotenv.config()
 
 app.use('/api/v1', uploadRouter)
+app.use(cors({
+    origin: '*',
+    credentials: true
+}))
 
 app.use(express.json())
 
